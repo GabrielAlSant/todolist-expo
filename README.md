@@ -1,0 +1,1 @@
+Um projeto de To do list, que utiliza o EXPO.
